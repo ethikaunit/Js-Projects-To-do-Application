@@ -1,0 +1,76 @@
+<!-- Save as index.html and open in your browser -->
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Todo — HTML / CSS / JS</title>
+    <link rel="stylesheet" href="style.css" >
+</head>
+<body>
+    <div class="wrap">
+        <header>
+            <h1>Todo — Simple Application using (HTML / CSS / JS)</h1>
+            <p class="lead">Local Storage, fast, keyboard-friendly todo list. Press Enter to add, Esc to cancel edit.</p>
+        </header>
+
+        <section class="card">
+            <form id="todoForm" class="add" autocomplete="off">
+                <input id="todoInput" type="text" placeholder="Add a todo and press Enter" />
+                <select id="prioritySelect" title="Priority" class="styled-select">
+                    <option value="normal">Normal</option>
+                    <option value="low">Low</option>
+                    <option value="high">High</option>
+                </select>
+                <input id="dueInput" type="date" title="Due date" alt="dd-mm-yyyy"/>
+                <button id="addBtn" type="submit">Add</button>
+                <button id="cancelEditBtn" type="button" class="secondary" style="display:none">Cancel</button>
+            </form>
+
+            <div class="controls">
+                <div class="filters" role="tablist" aria-label="Filters">
+                    <button data-filter="all" class="active">All</button>
+                    <button data-filter="active">Active</button>
+                    <button data-filter="completed">Completed</button>
+                </div>
+
+                <div class="search">
+                    <input id="searchInput" type="text" placeholder="Search todos..." />
+                </div>
+
+                <div style="display:flex; gap:6px; margin-left:8px;">
+                    <button id="exportBtn" class="btn" title="Download todos">Export</button>
+                    <button id="copyBtn" class="btn" title="Copy JSON">Copy</button>
+                    <button id="clearCompletedBtn" class="btn" title="Clear completed">Clear Completed</button>
+                </div>
+            </div>
+
+            <section id="listSection">
+                <ul id="todoList" class="list" aria-live="polite">1</ul>
+            </section>
+
+            <details class="import card" style="margin-top:12px;">
+                <summary style="cursor:pointer; padding:8px">Import / Replace todos</summary>
+                <div style="margin-top:8px; display:flex; flex-direction:column; gap:8px;">
+                    <textarea id="importTextarea" class="import-area"
+                        placeholder='Paste JSON array here (e.g. [{"text":"Buy milk","completed":false}])'></textarea>
+                    <div style="display:flex; gap:8px; align-items:center;">
+                        <input id="fileInput" type="file" accept="application/json" />
+                        <button id="importBtn">Import Paste</button>
+                        <button id="replaceBtn">Replace Current</button>
+                        <button id="clearImportBtn">Clear</button>
+                    </div>
+                </div>
+            </details>
+        </section>
+
+        <footer>
+            <span id="remainingSpan">0 remaining</span> · Built by Sakthi@EthikaUnit
+        </footer>
+    </div>
+
+<script src="script.js"></script>
+</body>
+
+</html>

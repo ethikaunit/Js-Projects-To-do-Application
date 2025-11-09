@@ -1,0 +1,281 @@
+
+/* Minimal, responsive styling */
+:root {
+    --bg: #f7fafc;
+    --card: #fff;
+    --muted: #6b7280;
+    --accent: #111827;
+    --success: #10b981;
+    --danger: #ef4444;
+    --glass: rgba(17, 24, 39, 0.03);
+}
+
+* {
+    box-sizing: border-box
+}
+
+html,
+body {
+    height: 100%
+}
+
+body {
+    font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+    margin: 0;
+    background: linear-gradient(180deg, #bcf5bf, #b6bcff 60%);
+    color: var(--accent);
+    display: flex;
+    align-items: flex-start;
+    justify-content: center;
+    padding: 28px;
+}
+
+.wrap {
+    width: 100%;
+    max-width: 900px;
+}
+
+header {
+    margin-bottom: 18px
+}
+
+h1 {
+    font-size: 28px;
+    margin: 0 0 6px
+}
+
+p.lead {
+    margin: 0;
+    color: var(--muted);
+    font-size: 14px
+}
+
+.card {
+    background: var(--card);
+    border-radius: 12px;
+    box-shadow: 0 6px 18px rgba(15, 23, 42, 0.08);
+    padding: 14px;
+    margin-bottom: 12px;
+}
+
+form.add {
+    display: flex;
+    gap: 8px;
+    align-items: center;
+}
+
+.add input[type="text"] {
+    flex: 1;
+    padding: 10px 12px;
+    border-radius: 8px;
+    border: 1px solid #cbcdd1;
+    font-size: 15px
+}
+
+ #prioritySelect {
+    appearance: none;
+    padding: 10px 40px 10px 12px;
+    border: 1px solid #aaa;
+    border-radius: 8px;
+    
+    background-size: 12px;
+}
+input[type="date"],
+#prioritySelect {
+    padding: 8px 12px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 16px;
+    background-color: #fff;
+    cursor: pointer;
+    transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+input[type="date"]:focus,
+#prioritySelect:focus {
+    border-color: #007bff;
+    box-shadow: 0 0 0 2px rgba(0, 123, 255, 0.2);
+    outline: none;
+}
+
+
+.styled-select:focus {
+  border-color: #6C63FF;
+  box-shadow: 0 0 5px rgba(108, 99, 255, 0.5);
+}
+
+
+.add button {
+    padding: 9px 12px;
+    border-radius: 8px;
+    border: none;
+    background: var(--accent);
+    color: #fff;
+    cursor: pointer
+}
+
+.add button.secondary {
+    background: #f3f4f6;
+    color: var(--accent);
+    border: 1px solid #e6e9ef
+}
+
+.controls {
+    display: flex;
+    gap: 8px;
+    margin: 12px 0;
+    align-items: center
+}
+
+.filters {
+    display: flex;
+    gap: 6px
+}
+
+.filters button {
+    padding: 7px 10px;
+    border-radius: 8px;
+    border: 1px solid #cbcdd1;
+    background: transparent;
+    cursor: pointer
+}
+
+.filters button.active {
+    background: var(--accent);
+    color: white;
+    border-color: var(--accent)
+}
+
+.search {
+    margin-left: auto
+ 
+}
+
+.search input {
+    padding: 8px 12px;
+    border-radius: 8px;
+    border: 1px solid #a5a5a5
+}
+
+.btn{
+    all: unset;
+    padding: 6px 10px;
+    border-radius: 8px;
+    background: var(--accent);
+    cursor: pointer;
+    color: #fff;
+
+}
+
+ul.list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 8px
+}
+
+li.todo {
+    display: flex;
+    gap: 10px;
+    align-items: flex-start;
+    padding: 10px;
+    border-radius: 10px;
+    border: 1px solid rgb(0 0 0 / 30%);
+}
+
+.todo .left {
+    display: flex;
+    gap: 10px;
+    align-items: flex-start
+}
+
+.todo .left input[type="checkbox"] {
+    width: 18px;
+    height: 18px;
+    margin-top: 4px
+}
+
+.meta {
+    font-size: 13px;
+    color: var(--muted);
+    margin-top: 6px;
+    display: flex;
+    gap: 8px;
+    align-items: center
+}
+
+.title {
+    font-weight: 600
+}
+
+.title.completed {
+    text-decoration: line-through;
+    color: #9aa3af;
+    font-weight: 500
+}
+
+.actions {
+    margin-left: auto;
+    display: flex;
+    gap: 8px;
+    align-items: center
+}
+
+.actions button {
+    padding: 6px 8px;
+    border-radius: 8px;
+    border: 1px solid #e6e9ef;
+    background: transparent;
+    cursor: pointer;
+    font-size: 13px
+}
+
+.small {
+    font-size: 13px;
+    color: var(--muted)
+}
+
+.badge {
+    padding: 4px 8px;
+    border-radius: 8px;
+    border: 1px solid #e6e9ef;
+    font-size: 12px
+}
+
+details.import {
+    margin-top: 12px
+}
+
+.import-area {
+    width: 100%;
+    min-height: 90px;
+    padding: 8px;
+    border-radius: 8px;
+    border: 1px dashed #e6e9ef;
+    resize: vertical
+}
+
+footer {
+    margin-top: 8px;
+    color: var(--accent);
+    font-size: 13px;
+    text-align: center
+}
+
+/* Responsive */
+@media (max-width:520px) {
+    .add {
+        flex-direction: column;
+        align-items: stretch
+    }
+
+    .search {
+        margin-left: 0
+    }
+
+    .actions {
+        flex-wrap: wrap
+    }
+}
